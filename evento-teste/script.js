@@ -6,15 +6,11 @@ const LINK_CARTAO = 'https://mpago.la/22gDmAh';   // R$ 265 em até 3x
 
 const CONFIG = {
   inicio: '2026-12-12T14:00:00-03:00',
+  // sem horário (dono, 03/12): o que vamos viver no evento
   programacao: [
-    ['14:00', 'Chegada, dinâmicas de quebra-gelo e Empreenda LGBT+.'],
-    ['15:30', 'Painel participativo sobre empreendedorismo, saúde mental e finanças.'],
-    ['17:00', 'Dinâmica em grupo e open food.'],
-    ['18:00', 'Painel participativo sobre LinkedIn, Instagram e TikTok.'],
-    ['19:00', 'Dinâmica surpresa.'],
-    ['20:00', 'Sorteios da noite.'],
-    ['20:30', 'Hora do networking.'],
-    ['22:00', 'Encerramento.']
+    { titulo: 'Rodas de conversa', temas: ['Saúde mental', 'Empreendedorismo', 'Finanças', 'Marketing de influência', 'LinkedIn', 'TikTok', 'Instagram'] },
+    { titulo: 'Dinâmicas surpresa para você fazer novas conexões e negócios' },
+    { titulo: 'Open food' }
   ],
   experiencias: [
     { foto: '/img/experiencia/comunidade.jpg', titulo: 'Comunidade', texto: 'Um ambiente acolhedor e livre de preconceitos, feito por nós e para nós.' },
@@ -79,7 +75,7 @@ const icone = (nome, classe = '') => `<svg class="ic ${classe}"><use href="#i-${
 
 // ---------- Conteúdo ----------
 $('agenda').innerHTML = CONFIG.programacao
-  .map(([h, t]) => `<li class="surge"><time>${h}</time><span>${t}</span></li>`).join('');
+  .map(p => `<li class="surge"><span class="agenda-marca"><svg class="ic"><use href="#i-check"/></svg></span><div><strong>${p.titulo}</strong>${p.temas ? `<ul class="temas">${p.temas.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}</div></li>`).join('');
 
 $('experiencias').innerHTML = CONFIG.experiencias.map(e => `
   <article class="cartao exp surge">
