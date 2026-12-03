@@ -104,8 +104,9 @@ ul, ol { list-style: none; }
 /* ---------- Abertura ---------- */
 .abertura {
   position: relative; isolation: isolate; overflow: hidden;
-  min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center;
-  text-align: center; padding: calc(var(--topo-h) + env(safe-area-inset-top) + 24px) 20px 64px;
+  display: flex; flex-direction: column; align-items: center;
+  /* começa logo abaixo do menu (centralizado na tela inteira sobrava um espaço grande no topo — dono, 03/12) */
+  text-align: center; padding: calc(var(--topo-h) + env(safe-area-inset-top) + 8px) 20px 48px;
 }
 .abertura-brilho {
   position: absolute; inset: 0; z-index: -1;
