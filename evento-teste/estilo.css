@@ -157,9 +157,9 @@ ul, ol { list-style: none; }
 .fichas .ic { width: 18px; height: 18px; color: #FF6A5E; }
 
 .contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(420px, 100%); margin-top: 24px; }   /* a mesma largura dos botões, com os números menores */
-.contagem div { background: var(--card); border: 1px solid var(--linha); border-radius: 12px; padding: 6px 0 5px; }
-.contagem b { display: block; font-family: var(--titulo); font-size: clamp(19px, 5vw, 24px); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; line-height: 1.1; }
-.contagem span { font-size: 11px; color: var(--cinza); }
+.contagem div { display: flex; align-items: baseline; justify-content: center; gap: 4px; background: var(--card); border: 1px solid var(--linha); border-radius: 999px; padding: 7px 0; }   /* número e palavra na mesma linha, na altura das fichas (dono, 03/12) */
+.contagem b { font-family: var(--titulo); font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; line-height: 1.2; }
+.contagem span { font-size: 13px; color: var(--cinza); }
 
 .abertura-acoes { display: flex; gap: 10px; margin-top: 24px; width: min(420px, 100%); }
 .abertura-acoes .pilula { flex: 1; padding: 0 12px; }
