@@ -156,7 +156,7 @@ ul, ol { list-style: none; }
 }
 .fichas .ic { width: 18px; height: 18px; color: #FF6A5E; }
 
-.contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(420px, 100%); margin-top: 24px; }   /* a mesma largura dos botões, com os números menores */
+.contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(420px, 100%); }   /* a mesma largura dos botões, com os números menores */
 .contagem div { display: flex; align-items: baseline; justify-content: center; gap: 4px; background: var(--card); border: 1px solid var(--linha); border-radius: 999px; padding: 7px 0; }   /* número e palavra na mesma linha, na altura das fichas (dono, 03/12) */
 .contagem b { font-family: var(--titulo); font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; line-height: 1.2; }
 .contagem span { font-size: 13px; color: var(--cinza); }
@@ -303,6 +303,9 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 
 /* ---------- Rodapé ---------- */
 .rodape { border-top: 1px solid var(--linha); padding: 56px 0 calc(28px + env(safe-area-inset-bottom)); background: #141317; }
+/* o contador fica no rodapé, com "Faltam" (dono, 03/12) */
+.rodape-contagem { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px solid var(--linha); }
+.faltam { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #FF6A5E; }
 .rodape-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
 .rodape-marca { max-width: 360px; }
 .rodape-logo { width: 150px; }

@@ -19,7 +19,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/evento-teste/estilo.css?v=17">
+<link rel="stylesheet" href="/evento-teste/estilo.css?v=18">
 </head>
 <body>
 
@@ -91,13 +91,6 @@
     <li><svg class="ic"><use href="#i-clock"/></svg>14h às 22h</li>
     <li><svg class="ic"><use href="#i-pin"/></svg>Onze Onze House, São Paulo</li>
   </ul>
-
-  <div class="contagem" id="contagem" aria-label="Contagem regressiva para o evento">
-    <div><b id="cd-dias">00</b><span>dias</span></div>
-    <div><b id="cd-horas">00</b><span>horas</span></div>
-    <div><b id="cd-min">00</b><span>min</span></div>
-    <div><b id="cd-seg">00</b><span>seg</span></div>
-  </div>
 
   <div class="abertura-acoes">
     <a href="#ingressos" class="pilula azul">Garantir ingresso</a>
@@ -218,6 +211,15 @@
 
 <footer class="rodape" id="rodape">
   <div class="caixa">
+    <div class="rodape-contagem">
+      <span class="faltam">Faltam</span>
+      <div class="contagem" id="contagem" aria-label="Contagem regressiva para o evento">
+        <div><b id="cd-dias">00</b><span>dias</span></div>
+        <div><b id="cd-horas">00</b><span>horas</span></div>
+        <div><b id="cd-min">00</b><span>min</span></div>
+        <div><b id="cd-seg">00</b><span>seg</span></div>
+      </div>
+    </div>
     <div class="rodape-topo">
       <div class="rodape-marca">
         <img src="/img/logo2.png" alt="Gays e Garotas Hub" class="rodape-logo" width="1080" height="512" loading="lazy">
