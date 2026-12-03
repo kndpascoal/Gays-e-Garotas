@@ -13,7 +13,7 @@
   --rosa-texto: #E95092;
   --azul: #0974E0;
   --azul-texto: #4A9EFC;
-  --vermelho: #FF1B0D;
+  --vermelho: #FF1B0D;   /* o único vermelho do site: o da saudação de Dezembro Vermelho no app (dono, 03/12) */
   --pix: #4FD1C2;       /* o verde-azulado do Pix no app (components/PriceText, escuro) */
   --sistema: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
   --titulo: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, system-ui, sans-serif;
@@ -128,11 +128,11 @@ ul, ol { list-style: none; }
 .circulo-runas { position: absolute; inset: 0; }
 .circulo-runas .anel {
   position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
-  fill: none; stroke: #FF4A3D; stroke-width: .7; stroke-linecap: round; stroke-linejoin: round;
+  fill: none; stroke: var(--vermelho); stroke-width: .7; stroke-linecap: round; stroke-linejoin: round;
   filter: drop-shadow(0 0 3px rgba(255, 27, 13, .8));
   will-change: transform; animation: gira 60s linear infinite;
 }
-.circulo-runas .runa { stroke: #FF9A8F; stroke-width: 1.4; }
+.circulo-runas .runa { stroke: var(--vermelho); stroke-width: 1.4; }
 .circulo-runas .tracejado { stroke-dasharray: 2 3; }
 .circulo-runas .anel-1 { animation-duration: 90s; }
 .circulo-runas .anel-2 { animation-duration: 55s; animation-direction: reverse; }
@@ -144,7 +144,7 @@ ul, ol { list-style: none; }
 .baile {
   font-family: var(--baile); font-weight: 400; line-height: 1.05;
   font-size: clamp(28px, 9.2vw, 60px); letter-spacing: .01em;
-  color: #FF3B2E; text-shadow: 0 0 12px rgba(255, 27, 13, .4);
+  color: var(--vermelho); text-shadow: 0 0 12px rgba(255, 27, 13, .4);
 }
 .abertura-texto { max-width: 560px; margin-top: 10px; color: rgba(243, 245, 244, .86); font-size: clamp(16px, 2.2vw, 19px); text-wrap: balance; }
 
@@ -154,7 +154,7 @@ ul, ol { list-style: none; }
   background: var(--card); border: 1px solid var(--linha);
   font-size: 14px; font-weight: 500;
 }
-.fichas .ic { width: 18px; height: 18px; color: #FF6A5E; }
+.fichas .ic { width: 18px; height: 18px; color: var(--vermelho); }
 
 .contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(420px, 100%); }   /* a mesma largura dos botões, com os números menores */
 .contagem div { display: flex; align-items: baseline; justify-content: center; gap: 4px; background: var(--card); border: 1px solid var(--linha); border-radius: 999px; padding: 7px 0; }   /* número e palavra na mesma linha, na altura das fichas (dono, 03/12) */
@@ -168,7 +168,7 @@ ul, ol { list-style: none; }
 
 /* ---------- Seções ---------- */
 .secao { padding: clamp(48px, 7vw, 88px) 0; }
-.rotulo { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #FF6A5E; margin-bottom: 8px; }
+.rotulo { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--vermelho); margin-bottom: 8px; }
 .rotulo.pequeno { font-size: 12px; margin-bottom: 6px; }
 h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight: 700; letter-spacing: -.025em; line-height: 1.08; margin-bottom: 18px; }
 .intro { color: var(--cinza); max-width: 680px; margin: -4px 0 28px; }
@@ -180,7 +180,7 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 .lista-grupo { background: var(--card); border-radius: var(--raio); border: 1px solid var(--linha); overflow: hidden; }
 .agenda li { display: grid; grid-template-columns: 64px 1fr; gap: 14px; align-items: baseline; padding: 15px 20px; position: relative; }
 .agenda li + li::before, .faq-item + .faq-item::before { content: ""; position: absolute; top: 0; left: 20px; right: 0; height: 1px; background: var(--linha); }
-.agenda time { font-weight: 600; font-variant-numeric: tabular-nums; color: #FF6A5E; }
+.agenda time { font-weight: 600; font-variant-numeric: tabular-nums; color: var(--vermelho); }
 
 /* Faixa que passa para o lado no celular e vira grade no computador */
 .faixa {
@@ -209,7 +209,7 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 .endereco strong { display: block; font-size: 16px; font-weight: 600; }
 .endereco small { display: block; font-size: 14px; color: var(--cinza); line-height: 1.35; }
 .endereco .seta { margin-left: auto; color: var(--cinza); width: 18px; height: 18px; }
-.icone-fundo { width: 40px; height: 40px; border-radius: 12px; background: #28282B; display: grid; place-items: center; flex: none; color: #FF6A5E; }
+.icone-fundo { width: 40px; height: 40px; border-radius: 12px; background: #28282B; display: grid; place-items: center; flex: none; color: var(--vermelho); }
 
 .fotos .foto { border-radius: var(--raio); overflow: hidden; aspect-ratio: 4 / 5; background: var(--card); }
 .fotos .foto img { width: 100%; height: 100%; object-fit: cover; }
@@ -217,7 +217,7 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 /* ---------- Ingresso ---------- */
 .ingresso { padding: 24px; }
 .ingresso-topo { display: flex; align-items: center; gap: 12px; margin-bottom: 18px; }
-.ingresso-topo .icone-fundo { color: #FF6A5E; }
+.ingresso-topo .icone-fundo { color: var(--vermelho); }
 .ingresso-topo h3 { font-size: 21px; font-weight: 700; letter-spacing: -.015em; }
 .ingresso-topo p { font-size: 14px; color: var(--cinza); }
 .opcoes { background: var(--card-2); border-radius: 18px; overflow: hidden; }
@@ -305,7 +305,7 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 .rodape { border-top: 1px solid var(--linha); padding: 56px 0 calc(28px + env(safe-area-inset-bottom)); background: #141317; }
 /* o contador fica no rodapé, com "Faltam" (dono, 03/12) */
 .rodape-contagem { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px solid var(--linha); }
-.faltam { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: #FF6A5E; }
+.faltam { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--vermelho); }
 .rodape-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
 .rodape-marca { max-width: 360px; }
 .rodape-logo { width: 150px; }
