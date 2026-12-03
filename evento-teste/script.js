@@ -105,8 +105,8 @@ $('ambientes').innerHTML = CONFIG.ambientes.map(a => `
       <div class="opcoes">
         <div class="opcao">
           <div class="opcao-info">
-            <span class="opcao-nome">Pix <span class="selo">9% de desconto</span></span>
-            <div class="preco">${t.pix}</div>
+            <span class="opcao-nome"><span class="pix-nome">${icone('pix')}Pix</span><span class="selo">9% de desconto</span></span>
+            <div class="preco verde">${t.pix}</div>
           </div>
           ${botao(LINK_PIX, 'Comprar no Pix')}
         </div>

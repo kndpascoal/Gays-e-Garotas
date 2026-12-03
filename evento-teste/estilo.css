@@ -14,6 +14,7 @@
   --azul: #0974E0;
   --azul-texto: #4A9EFC;
   --vermelho: #FF1B0D;
+  --pix: #4FD1C2;       /* o verde-azulado do Pix no app (components/PriceText, escuro) */
   --sistema: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
   --titulo: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, system-ui, sans-serif;
   --baile: "Cinzel Decorative", Georgia, serif;
@@ -147,18 +148,20 @@ ul, ol { list-style: none; }
 .fichas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 22px; }
 .fichas li {
   display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px 7px 11px; border-radius: 999px;
-  background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .08);
+  background: var(--card); border: 1px solid var(--linha);
   font-size: 14px; font-weight: 500;
 }
 .fichas .ic { width: 18px; height: 18px; color: #FF6A5E; }
 
 .contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(360px, 100%); margin-top: 26px; }
-.contagem div { background: rgba(34, 33, 37, .8); border: 1px solid var(--linha); border-radius: 16px; padding: 10px 0 8px; }
+.contagem div { background: var(--card); border: 1px solid var(--linha); border-radius: 16px; padding: 10px 0 8px; }
 .contagem b { display: block; font-family: var(--titulo); font-size: clamp(26px, 7vw, 34px); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; line-height: 1.1; }
 .contagem span { font-size: 12px; color: var(--cinza); }
 
 .abertura-acoes { display: flex; gap: 10px; margin-top: 28px; width: min(420px, 100%); }
 .abertura-acoes .pilula { flex: 1; padding: 0 12px; }
+/* fichas, contador e Sobre o Hub: o mesmo fundo dos cartões */
+.abertura-acoes .pilula.vidro { background: var(--card); border-color: var(--linha); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
 
 /* ---------- Seções ---------- */
 .secao { padding: clamp(48px, 7vw, 88px) 0; }
@@ -219,8 +222,13 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 .opcao + .opcao::before { content: ""; position: absolute; top: 0; left: 16px; right: 16px; height: 1px; background: rgba(255, 255, 255, .08); }
 .opcao-info { flex: 1; min-width: 0; }
 .opcao-nome { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; font-size: 15px; color: var(--cinza); }
-.selo { font-size: 12px; font-weight: 600; background: rgba(232, 69, 139, .22); color: var(--rosa-texto); padding: 2px 8px; border-radius: 999px; }
+.selo { font-size: 12px; font-weight: 600; background: rgba(79, 209, 194, .16); color: var(--pix); padding: 2px 8px; border-radius: 999px; }
 .preco { font-family: var(--titulo); font-size: 28px; font-weight: 700; letter-spacing: -.02em; color: var(--rosa-texto); line-height: 1.2; }
+.preco.verde, .barra-compra strong.verde { color: var(--pix); }
+.pix-nome { display: inline-flex; align-items: center; gap: 5px; color: var(--pix); font-weight: 600; }
+.pix-nome .ic { width: 15px; height: 15px; }
+.barra-compra strong.verde { display: flex; align-items: center; gap: 5px; }
+.barra-compra strong .ic { width: 16px; height: 16px; }
 .preco small { font-family: var(--sistema); font-size: 14px; font-weight: 500; color: var(--cinza); letter-spacing: 0; margin-left: 4px; }
 .opcao .pilula { flex: none; min-width: 150px; }
 .beneficios { margin-top: 18px; display: grid; gap: 10px; }
