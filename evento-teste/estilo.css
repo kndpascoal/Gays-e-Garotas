@@ -17,7 +17,7 @@
   --pix: #4FD1C2;       /* o verde-azulado do Pix no app (components/PriceText, escuro) */
   --sistema: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
   --titulo: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, system-ui, sans-serif;
-  --baile: "Cinzel Decorative", Georgia, serif;
+  --baile: "Uncial Antiqua", Georgia, serif;   /* escolhida pelo dono (03/12), Google Fonts, OFL */
   --topo-h: 64px;
   --raio: 22px;
   --largura: 1120px;
@@ -139,7 +139,7 @@ ul, ol { list-style: none; }
 @keyframes gira { to { transform: rotate(360deg); } }
 
 .baile {
-  font-family: var(--baile); font-weight: 700; line-height: 1.05;
+  font-family: var(--baile); font-weight: 400; line-height: 1.05;
   font-size: clamp(24px, 6.8vw, 52px); letter-spacing: .01em;
   color: #FF3B2E; text-shadow: 0 0 18px rgba(255, 27, 13, .55), 0 0 2px rgba(255, 27, 13, .9);
 }
