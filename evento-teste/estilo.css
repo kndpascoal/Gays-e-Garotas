@@ -118,7 +118,7 @@ ul, ol { list-style: none; }
 /* sem os links, o meio do menu fica vazio: no celular o círculo começa à altura do meio do botão do menu (dono, 03/12: subir, mas sem exagero) */
 @media (max-width: 1080px) { .abertura { padding-top: calc(env(safe-area-inset-top) + 40px); } }
 
-.hero-marca { position: relative; width: min(320px, 78vw); aspect-ratio: 1;   /* ~85% da largura do contador e dos botões; sem limite pela altura (encolhia no navegador do app) — dono, 03/12 */ display: grid; place-items: center; margin-bottom: 14px; }
+.hero-marca { position: relative; width: min(320px, 78vw); aspect-ratio: 1;   /* ~85% da largura do contador e dos botões; sem limite pela altura (encolhia no navegador do app) — dono, 03/12 */ display: grid; place-items: center; margin-bottom: clamp(22px, 6vw, 40px); }   /* respiro entre o círculo e o título (dono, 03/12) */
 .hero-marca::before {
   content: ""; position: absolute; inset: -12%; border-radius: 50%;   /* brilho mais forte atrás do círculo (dono, 03/12) */
   background: radial-gradient(circle, rgba(255, 27, 13, .62), rgba(255, 27, 13, .26) 42%, rgba(255, 27, 13, .08) 62%, transparent 74%);
@@ -148,10 +148,10 @@ ul, ol { list-style: none; }
   font-size: clamp(28px, 9.2vw, 60px); letter-spacing: .01em;
   background: linear-gradient(180deg, #FBEFD2, #D9B26A); -webkit-background-clip: text; background-clip: text; color: transparent;   /* champanhe da Noite celeste (dono, 03/12) */
 }
-.abertura-texto { max-width: 560px; margin-top: 10px; color: rgba(243, 245, 244, .86); font-size: clamp(16px, 2.2vw, 19px); text-wrap: balance; }
+.abertura-texto { max-width: 560px; margin-top: clamp(14px, 4vw, 24px); color: rgba(243, 245, 244, .86); font-size: clamp(16px, 2.2vw, 19px); text-wrap: balance; }
 
 /* data, horário e local nas pílulas (dono voltou para elas, 03/12) */
-.fichas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
+.fichas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: clamp(26px, 7vw, 44px); }
 .fichas li {
   display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px 7px 11px; border-radius: 999px;
   background: var(--card); border: 1px solid var(--linha);
@@ -164,7 +164,7 @@ ul, ol { list-style: none; }
 .contagem b { font-family: var(--titulo); font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.01em; line-height: 1.2; }
 .contagem span { font-size: 13px; color: var(--cinza); }
 
-.abertura-acoes { display: flex; gap: 10px; margin-top: 24px; width: min(420px, 100%); }
+.abertura-acoes { display: flex; gap: 10px; margin-top: clamp(26px, 7vw, 44px); width: min(420px, 100%); }
 .abertura-acoes .pilula { flex: 1; padding: 0 12px; }
 /* fichas, contador e Sobre o Hub: o mesmo fundo dos cartões */
 .abertura-acoes .pilula.vidro { background: var(--card); border-color: var(--linha); box-shadow: none; -webkit-backdrop-filter: none; backdrop-filter: none; }
