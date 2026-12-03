@@ -33,3 +33,5 @@
 .face::after { content: ""; position: absolute; inset: 0; z-index: 4; background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .14) 50%, transparent 65%); transform: translateX(-130%); animation: reflexo 5s ease-in-out infinite; }
 @keyframes reflexo { 0%, 60% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
 @media (prefers-reduced-motion: reduce) { .coroa, .coroa-luz, .carta, .carta-sobe, .face::after { animation: none !important; } }
+/* "Baile Místico" no champanhe da direção A (Noite celeste) (dono, 03/12) */
+.baile { background: linear-gradient(180deg, #FBEFD2, #D9B26A); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
