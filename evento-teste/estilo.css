@@ -124,7 +124,7 @@ ul, ol { list-style: none; }
   background: radial-gradient(circle, rgba(255, 27, 13, .38), rgba(255, 27, 13, .1) 50%, transparent 72%);
   filter: blur(16px);
 }
-.hero-logo { position: relative; width: 74%; }
+.hero-logo { position: relative; width: 66%; filter: drop-shadow(0 0 10px rgba(255, 27, 13, .55)); }
 .circulo-runas { position: absolute; inset: 0; }
 .circulo-runas .anel {
   position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible;
@@ -328,6 +328,8 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
   .rodape-colunas a { padding: 4px 0; font-size: 15px; }
   .rodape-base { flex-direction: column; align-items: center; margin-top: 32px; }
 }
+/* o logo da Mirtilus, dona do Gays e Garotas Hub (o mesmo do fim das Configurações do app) */
+.mirtilus { width: 92px; height: auto; }
 .feito { display: inline-flex; align-items: center; gap: 5px; }
 .feito .ic { width: 15px; height: 15px; color: var(--rosa); fill: var(--rosa); stroke: none; }
 
