@@ -306,6 +306,7 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 /* o contador fica no rodapé, com "Faltam" (dono, 03/12) */
 .rodape-contagem { display: flex; flex-direction: column; align-items: center; gap: 10px; padding-bottom: 36px; margin-bottom: 36px; border-bottom: 1px solid var(--linha); }
 .faltam { font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--vermelho); }
+.para-evento { font-size: 14px; color: var(--cinza); }
 .rodape-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
 .rodape-marca { max-width: 360px; }
 .rodape-logo { width: 150px; }
