@@ -150,12 +150,14 @@ ul, ol { list-style: none; }
 }
 .abertura-texto { max-width: 560px; margin-top: 10px; color: rgba(243, 245, 244, .86); font-size: clamp(16px, 2.2vw, 19px); text-wrap: balance; }
 
-/* data, horário e local em três blocos lado a lado (dono escolheu a opção B, 03/12) */
-.fichas { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; width: min(420px, 100%); margin-top: 24px; }
-.fichas li { display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 14px 6px; background: var(--card); border: 1px solid var(--linha); border-radius: 18px; }
-.fichas .ic { width: 22px; height: 22px; color: var(--vermelho); margin-bottom: 2px; }
-.fichas b { font-size: 17px; }
-.fichas span { font-size: 13px; color: var(--cinza); }
+/* data, horário e local nas pílulas (dono voltou para elas, 03/12) */
+.fichas { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 24px; }
+.fichas li {
+  display: inline-flex; align-items: center; gap: 7px; padding: 7px 14px 7px 11px; border-radius: 999px;
+  background: var(--card); border: 1px solid var(--linha);
+  font-size: 14px; font-weight: 500;
+}
+.fichas .ic { width: 18px; height: 18px; color: var(--vermelho); }
 
 .contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(420px, 100%); }   /* a mesma largura dos botões, com os números menores */
 .contagem div { display: flex; align-items: baseline; justify-content: center; gap: 4px; background: var(--card); border: 1px solid var(--linha); border-radius: 999px; padding: 7px 0; }   /* número e palavra na mesma linha, na altura das fichas (dono, 03/12) */
