@@ -75,7 +75,7 @@ const icone = (nome, classe = '') => `<svg class="ic ${classe}"><use href="#i-${
 
 // ---------- Conteúdo ----------
 $('agenda').innerHTML = CONFIG.programacao
-  .map(p => `<li class="surge"><span class="agenda-marca"><svg class="ic"><use href="#i-check"/></svg></span><div><strong>${p.titulo}</strong>${p.temas ? `<ul class="temas">${p.temas.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}</div></li>`).join('');
+  .map(p => `<li class="surge"><strong>${p.titulo}</strong>${p.temas ? `<p class="temas">${p.temas.map(t => `<span>${t}</span>`).join(' ')}</p>` : ''}</li>`).join('');
 
 $('experiencias').innerHTML = CONFIG.experiencias.map(e => `
   <article class="cartao exp surge">

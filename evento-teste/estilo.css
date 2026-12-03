@@ -181,12 +181,11 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 
 /* Lista agrupada, como nos Ajustes do iPhone */
 .lista-grupo { background: var(--card); border-radius: var(--raio); border: 1px solid var(--linha); overflow: hidden; }
-.agenda > li { display: grid; grid-template-columns: 28px 1fr; gap: 14px; align-items: start; padding: 16px 20px; position: relative; }
-.agenda strong { font-weight: 600; font-size: 16px; line-height: 1.4; }
-.agenda-marca { width: 28px; height: 28px; border-radius: 50%; background: rgba(255, 106, 94, .14); color: #FF6A5E; display: grid; place-items: center; }
-.agenda-marca .ic { width: 16px; height: 16px; }
-.temas { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
-.temas li { padding: 5px 11px; border-radius: 999px; background: var(--card-2); font-size: 14px; color: rgba(243, 245, 244, .9); }
+.agenda > li { padding: 16px 20px; position: relative; }
+.agenda strong { display: block; font-weight: 600; font-size: 16px; line-height: 1.4; }
+.temas { margin-top: 6px; color: var(--cinza); font-size: 15px; line-height: 1.6; }
+.temas span { white-space: nowrap; }
+.temas span:not(:last-child)::after { content: " ·"; }
 .agenda > li + li::before, .faq-item + .faq-item::before { content: ""; position: absolute; top: 0; left: 20px; right: 0; height: 1px; background: var(--linha); }
 .agenda time { font-weight: 600; font-variant-numeric: tabular-nums; color: #FF6A5E; }
 
