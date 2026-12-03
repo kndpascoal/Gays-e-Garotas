@@ -156,10 +156,10 @@ ul, ol { list-style: none; }
 }
 .fichas .ic { width: 18px; height: 18px; color: #FF6A5E; }
 
-.contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(360px, 100%); margin-top: 24px; }
-.contagem div { background: var(--card); border: 1px solid var(--linha); border-radius: 16px; padding: 10px 0 8px; }
-.contagem b { display: block; font-family: var(--titulo); font-size: clamp(26px, 7vw, 34px); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; line-height: 1.1; }
-.contagem span { font-size: 12px; color: var(--cinza); }
+.contagem { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; width: min(300px, 100%); margin-top: 24px; }
+.contagem div { background: var(--card); border: 1px solid var(--linha); border-radius: 14px; padding: 8px 0 6px; }
+.contagem b { display: block; font-family: var(--titulo); font-size: clamp(22px, 6vw, 28px); font-weight: 700; font-variant-numeric: tabular-nums; letter-spacing: -.02em; line-height: 1.1; }
+.contagem span { font-size: 11px; color: var(--cinza); }
 
 .abertura-acoes { display: flex; gap: 10px; margin-top: 24px; width: min(420px, 100%); }
 .abertura-acoes .pilula { flex: 1; padding: 0 12px; }
