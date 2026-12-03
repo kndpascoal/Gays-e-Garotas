@@ -95,7 +95,8 @@ ul, ol { list-style: none; }
   .topo-links { display: none; }
   #menuBotao { display: inline-flex; }
 }
-@media (max-width: 420px) {
+/* No celular, o Comprar fica na barra de baixo (e no Garantir ingresso da abertura), sem repetir no topo */
+@media (max-width: 760px) {
   .topo-acoes .pilula.pequena { display: none; }
 }
 
@@ -294,11 +295,7 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 .rodape-topo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 40px; }
 .rodape-marca { max-width: 360px; }
 .rodape-logo { width: 150px; }
-.orgulho { display: flex; width: 120px; height: 4px; border-radius: 2px; overflow: hidden; margin: 14px 0; }
-.orgulho i { flex: 1; }
-.orgulho i:nth-child(1) { background: #E40303; } .orgulho i:nth-child(2) { background: #FF8C00; } .orgulho i:nth-child(3) { background: #FFED00; }
-.orgulho i:nth-child(4) { background: #008026; } .orgulho i:nth-child(5) { background: #004DFF; } .orgulho i:nth-child(6) { background: #750787; }
-.rodape-marca p { font-size: 14px; color: var(--cinza); }
+.rodape-marca p { font-size: 14px; color: var(--cinza); margin-top: 14px; }
 .redes { display: flex; gap: 8px; margin-top: 16px; }
 .redes a { width: 40px; height: 40px; border-radius: 50%; background: var(--card); border: 1px solid var(--linha); display: grid; place-items: center; transition: background-color .2s; }
 .redes a:hover { background: var(--card-2); }
@@ -308,6 +305,18 @@ h2 { font-family: var(--titulo); font-size: clamp(30px, 5vw, 46px); font-weight:
 .rodape-colunas a { display: block; font-size: 15px; padding: 5px 0; color: rgba(243, 245, 244, .86); }
 .rodape-colunas a:hover { color: #fff; }
 .rodape-base { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--linha); font-size: 13px; color: var(--cinza); }
+/* Rodapé do celular: centralizado e compacto, os links numa linha que quebra */
+@media (max-width: 760px) {
+  .rodape { padding-top: 44px; text-align: center; }
+  .rodape-topo { flex-direction: column; align-items: center; gap: 28px; }
+  .rodape-marca { display: flex; flex-direction: column; align-items: center; }
+  .rodape-logo { width: 112px; }
+  .rodape-colunas { flex-direction: column; gap: 18px; }
+  .rodape-colunas h4 { display: none; }
+  .rodape-colunas > div { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 18px; }
+  .rodape-colunas a { padding: 4px 0; font-size: 15px; }
+  .rodape-base { flex-direction: column; align-items: center; margin-top: 32px; }
+}
 .feito { display: inline-flex; align-items: center; gap: 5px; }
 .feito .ic { width: 15px; height: 15px; color: var(--rosa); fill: var(--rosa); stroke: none; }
 

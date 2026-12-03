@@ -203,13 +203,15 @@ $('videoLuize').addEventListener('click', function () {
 (function rolagem() {
   const topo = $('topo'), barra = $('barraCompra'), voltar = $('voltarTopo');
   const abertura = $('inicio'), ingressos = $('ingressos');
-  let vendoIngressos = false;
-  new IntersectionObserver(([e]) => { vendoIngressos = e.isIntersecting; atualiza(); }, { threshold: 0.05 }).observe(ingressos);
+  // A barra some na parte dos ingressos (o cartão já está na tela) e no rodapé (para não cobrir os links)
+  const vendo = new Set();
+  const io = new IntersectionObserver(es => { es.forEach(e => e.isIntersecting ? vendo.add(e.target) : vendo.delete(e.target)); atualiza(); }, { threshold: 0.05 });
+  io.observe(ingressos); io.observe($('rodape'));
   function atualiza() {
     const y = scrollY;
     topo.classList.toggle('rolou', y > 8);
     const passou = y > abertura.offsetHeight * 0.7;
-    const mostra = passou && !vendoIngressos;
+    const mostra = passou && vendo.size === 0;
     barra.classList.toggle('mostra', mostra);
     barra.setAttribute('aria-hidden', String(!mostra));
     barra.querySelector('a').tabIndex = mostra ? 0 : -1;
