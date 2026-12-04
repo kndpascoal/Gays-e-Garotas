@@ -119,7 +119,8 @@ ul, ol { list-style: none; }
 }
 .abertura::after { content: ""; position: absolute; inset: auto 0 0; height: 140px; z-index: -1; background: linear-gradient(transparent, var(--bg)); }
 /* sem os links, o meio do menu fica vazio: no celular o círculo começa à altura do meio do botão do menu (dono, 03/12: subir, mas sem exagero) */
-@media (max-width: 1080px) { .abertura { padding-top: calc(env(safe-area-inset-top) + 40px); } }
+/* dono, 03/12: descer um pouco, para não sobrar espaço embaixo dos botões */
+@media (max-width: 1080px) { .abertura { padding-top: calc(env(safe-area-inset-top) + 64px); } }
 
 .hero-marca { position: relative; width: min(320px, 78vw); aspect-ratio: 1;   /* ~85% da largura do contador e dos botões; sem limite pela altura (encolhia no navegador do app) — dono, 03/12 */ display: grid; place-items: center; margin-bottom: clamp(22px, 6vw, 40px); }   /* respiro entre o círculo e o título (dono, 03/12) */
 .hero-marca::before {
