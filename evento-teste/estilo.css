@@ -129,6 +129,14 @@ ul, ol { list-style: none; }
   background: radial-gradient(circle, rgba(255, 27, 13, .62), rgba(255, 27, 13, .26) 42%, rgba(255, 27, 13, .08) 62%, transparent 74%);
   filter: blur(22px); animation: pulsa 5s ease-in-out infinite;
 }
+/* a coroa de luz do conceito Eclipse atrás do círculo (dono, 03/12) */
+.eclipse-coroa { position: absolute; inset: -30%; border-radius: 50%;
+  background: repeating-conic-gradient(from 0deg, rgba(255, 236, 205, .55) 0 .6deg, transparent .6deg 4deg);
+  -webkit-mask: radial-gradient(circle, transparent 36%, #000 38%, transparent 70%); mask: radial-gradient(circle, transparent 36%, #000 38%, transparent 70%);
+  filter: blur(1.2px); animation: gira 120s linear infinite, tremula 5s ease-in-out infinite; }
+.eclipse-brilho { position: absolute; inset: 2%; border-radius: 50%; box-shadow: 0 0 30px 6px rgba(255, 240, 215, .85), 0 0 90px 30px rgba(255, 196, 130, .35), 0 0 180px 60px rgba(160, 120, 255, .18); animation: tremula 5s ease-in-out infinite; }
+@keyframes tremula { 50% { opacity: .75; } }
+@media (prefers-reduced-motion: reduce) { .eclipse-coroa, .eclipse-brilho { animation: none; } }
 .hero-logo { position: relative; width: 78%;   /* maior na frente do círculo (dono, 03/12) */ filter: drop-shadow(0 0 10px rgba(255, 27, 13, .55)); }
 .circulo-runas { position: absolute; inset: 0; }
 .circulo-runas .anel {
