@@ -8,7 +8,7 @@ const CONFIG = {
   inicio: '2026-12-12T14:00:00-03:00',
   // sem horário (dono, 03/12): o que vamos viver no evento
   programacao: [
-    { titulo: 'Rodas de conversa', temas: ['Saúde mental', 'Empreendedorismo', 'Finanças', 'Marketing de influência', 'LinkedIn', 'TikTok', 'Instagram'] },
+    { titulo: 'Rodas de conversa sobre:', temas: ['Saúde mental', 'Empreendedorismo', 'Finanças', 'Marketing de influência', 'LinkedIn', 'TikTok', 'Instagram'] },
     { titulo: 'Dinâmicas surpresa para você fazer novas conexões e negócios' },
     { titulo: 'Open food' }
   ],
@@ -75,7 +75,7 @@ const icone = (nome, classe = '') => `<svg class="ic ${classe}"><use href="#i-${
 
 // ---------- Conteúdo ----------
 $('agenda').innerHTML = CONFIG.programacao
-  .map(p => `<li class="surge"><strong>${p.titulo}</strong>${p.temas ? `<p class="temas">${p.temas.map(t => `<span>${t}</span>`).join(' ')}</p>` : ''}</li>`).join('');
+  .map(p => `<li class="surge"><strong>${p.titulo}</strong>${p.temas ? `<ul class="temas">${p.temas.map(t => `<li>${t}</li>`).join('')}</ul>` : ''}</li>`).join('');
 
 $('experiencias').innerHTML = CONFIG.experiencias.map(e => `
   <article class="cartao exp surge">
