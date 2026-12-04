@@ -3,12 +3,12 @@
 <head>
 <!-- Google Analytics e Tag Manager: só depois de a pessoa aceitar os cookies (cookies.js) -->
 <script src="/cookies.js?v=2" defer></script>
-
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="theme-color" content="#18171B">
 <title>Gays e Garotas Hub - Baile Místico</title>
-
-
+<link rel="canonical" href="https://gaysegarotas.com.br/evento/">
 <meta name="description" content="Participe do Gays e Garotas Hub - Baile Místico no Onze Onze House - Espaço Cultural, em São Paulo. O Gays e Garotas Hub oferece conexões reais para a comunidade LGBTQIAPN+, creators, empreendedores e networking. Garanta seu ingresso!">
 
 <!-- Open Graph / Redes Sociais -->
@@ -25,12 +25,11 @@
 <meta name="twitter:description" content="Participe do Gays e Garotas Hub - Baile Místico no Onze Onze House - Espaço Cultural, em São Paulo. Conexões reais para a comunidade LGBTQIAPN+, creators, empreendedores e networking. Garanta seu ingresso!">
 <meta name="twitter:image" content="https://gaysegarotas.com.br/img/imgevento/baile-mistico.png">
 
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
-<link rel="shortcut icon" href="/favicon.png" type="image/png">
+<link rel="icon" type="image/png" href="/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Cinzel+Decorative:wght@700&family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Uncial+Antiqua&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/evento/estilo.css?v=38">
 
 <!-- Schema de Evento -->
 <script type="application/ld+json">
@@ -85,335 +84,249 @@
   }
 }
 </script>
-
-<link rel="stylesheet" href="/evento/estilo.css?v=14">
-
-<script>
-  if (/constructor/i.test(window.HTMLElement) || (function (p) { return p.toString() === "[object SafariRemoteNotification]"; })(!window['safari'] || (typeof safari !== 'undefined' && window['safari'].pushNotification))) {
-    document.documentElement.classList.add('is-safari');
-  }
-</script>
 </head>
 <body>
 
-<header>
-  <nav class="nav">
-    <a href="#" class="logo-link">
-      <img src="/img/g.png" alt="Gays e Garotas Hub" class="logo-img">
-    </a>
-    <div class="nav-mobile-countdown" id="navMobileCountdown">
-      <span class="nav-cd-label">Faltam:</span>
-      <div class="nav-cd-dias" id="nav-cd-dias">00</div>
-      <span class="nav-cd-time" id="nav-cd-horas">00</span>
-      <span class="nav-cd-sep">:</span>
-      <span class="nav-cd-time" id="nav-cd-min">00</span>
-      <span class="nav-cd-sep">:</span>
-      <span class="nav-cd-time" id="nav-cd-seg">00</span>
-    </div>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#programacao" class="bootzy">Programação</a></li>
-      <li><a href="#experiencia" class="bootzy">Experiência</a></li>
-      <li><a href="#espaco" class="bootzy">Espaço</a></li>
-      <li><a href="#ingressos" class="bootzy">Ingressos</a></li>
-      <li><a href="#empreenda" class="bootzy">Empreenda LGBT+</a></li>
-      <li><a href="#sobre-hub" class="bootzy">Sobre o HUB</a></li>
-      <li><a href="#edicoes-anteriores" class="bootzy">Edições</a></li>
-      <li><a href="#info" class="bootzy">FAQ</a></li>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-5.6-7-11.2a7 7 0 0 1 14 0C19 15.4 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6.5 9.5L12 15l5.5-5.5"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6.5 14.5L12 9l5.5 5.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4.5 7.5h15M4.5 12h15M4.5 16.5h15"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6.5 6.5l11 11M17.5 6.5l-11 11"/></symbol>
+  <symbol id="i-ticket" viewBox="0 0 24 24"><path d="M3.5 8.5V6.5a1.5 1.5 0 0 1 1.5-1.5h14a1.5 1.5 0 0 1 1.5 1.5v2a3.5 3.5 0 0 0 0 7v2a1.5 1.5 0 0 1-1.5 1.5H5a1.5 1.5 0 0 1-1.5-1.5v-2a3.5 3.5 0 0 0 0-7z"/><path d="M14.5 5v14" stroke-dasharray="2 2.5"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 19.5s-7.5-4.4-7.5-10A4.2 4.2 0 0 1 12 7a4.2 4.2 0 0 1 7.5 2.5c0 5.6-7.5 10-7.5 10z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path d="M14 3.5v10.5a3.2 3.2 0 1 1-2.4-3.1"/><path d="M14 3.5a5 5 0 0 0 5 5"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V16.5M8 7.6v.01M12 16.5v-6M12 13.5a2.8 2.8 0 0 1 5.6 0v3"/></symbol>
+  <!-- o Pix do Phosphor (MIT), o mesmo do app -->
+  <symbol id="i-pix" viewBox="0 0 256 256"><path fill="currentColor" stroke="none" d="m235.34 139.28-19.56 19.55A4 4 0 0 1 213 160h-41.68l-32-32 32-32H213a4 4 0 0 1 2.82 1.17l19.56 19.55a16 16 0 0 1-.04 22.56M67.05 80H88a8 8 0 0 1 5.65 2.34L128 116.68l34.35-34.34A8 8 0 0 1 168 80h21a4 4 0 0 0 2.83-6.83l-52.5-52.51a16 16 0 0 0-22.56 0L64.22 73.17A4 4 0 0 0 67.05 80M189 176h-21a8 8 0 0 1-5.650-2.34L128 139.31l-34.35 34.35A8 8 0 0 1 88 176H67a4 4 0 0 0-2.83 6.83l52.5 52.51a16 16 0 0 0 22.56 0l52.5-52.51A4 4 0 0 0 189 176m-72.26-48-32-32H43a4 4 0 0 0-2.82 1.17l-19.52 19.55a16 16 0 0 0 0 22.56l19.56 19.55A4 4 0 0 0 43 160h41.68Z"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.8v12.4a.8.8 0 0 0 1.2.7l10-6.2a.8.8 0 0 0 0-1.4l-10-6.2A.8.8 0 0 0 8 5.8z"/></symbol>
+</svg>
+
+<header class="topo" id="topo">
+  <nav class="topo-barra">
+    <a href="#inicio" class="topo-logo" aria-label="Gays e Garotas Hub, início"><img src="/img/g.png" alt="" width="34" height="33"></a>
+    <ul class="topo-links">
+      <li><a href="#programacao">Programação</a></li>
+      <li><a href="#experiencia">Experiência</a></li>
+      <li><a href="#espaco">Espaço</a></li>
+      <li><a href="#ingressos">Ingressos</a></li>
+      <li><a href="#empreenda">Empreenda LGBT+</a></li>
+      <li><a href="#sobre">Sobre o Hub</a></li>
+      <li><a href="#edicoes">Edições</a></li>
+      <li><a href="#perguntas">Perguntas</a></li>
     </ul>
-    <div class="nav-cta">
-      <a href="#ingressos" class="btn bootzy link-pagamento-global">Comprar ingresso</a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" type="button">☰</button>
+    <div class="topo-acoes">
+      <a href="#ingressos" class="pilula azul pequena">Comprar ingresso</a>
+      <button class="botao-vidro" id="menuBotao" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menuLista">
+        <svg class="ic"><use href="#i-menu"/></svg>
+      </button>
     </div>
   </nav>
+  <div class="menu" id="menuLista" hidden>
+    <a href="#programacao">Programação</a>
+    <a href="#experiencia">Experiência</a>
+    <a href="#espaco">Espaço</a>
+    <a href="#ingressos">Ingressos</a>
+    <a href="#empreenda">Empreenda LGBT+</a>
+    <a href="#sobre">Sobre o Hub</a>
+    <a href="#edicoes">Edições anteriores</a>
+    <a href="#perguntas">Perguntas frequentes</a>
+  </div>
 </header>
 
+<main>
+
 <section class="abertura" id="inicio">
-  <div class="abertura-conteudo">
-    <div class="hero-marca reveal">
-      <div class="circulo-runas" aria-hidden="true"><svg class="anel anel-1" viewBox="-100 -100 200 200"><circle r="97"/><circle r="93"/><path d="M0 -93L0 -85M8.11 -92.65L7.76 -88.66M16.15 -91.59L15.45 -87.65M24.07 -89.83L23.03 -85.97M31.81 -87.39L30.44 -83.63M39.3 -84.29L37.61 -80.66M46.5 -80.54L42.5 -73.61M53.34 -76.18L51.05 -72.9M59.78 -71.24L57.21 -68.18M65.76 -65.76L62.93 -62.93M71.24 -59.78L68.18 -57.21M76.18 -53.34L72.9 -51.05M80.54 -46.5L73.61 -42.5M84.29 -39.3L80.66 -37.61M87.39 -31.81L83.63 -30.44M89.83 -24.07L85.97 -23.03M91.59 -16.15L87.65 -15.45M92.65 -8.11L88.66 -7.76M93 0L85 0M92.65 8.11L88.66 7.76M91.59 16.15L87.65 15.45M89.83 24.07L85.97 23.03M87.39 31.81L83.63 30.44M84.29 39.3L80.66 37.61M80.54 46.5L73.61 42.5M76.18 53.34L72.9 51.05M71.24 59.78L68.18 57.21M65.76 65.76L62.93 62.93M59.78 71.24L57.21 68.18M53.34 76.18L51.05 72.9M46.5 80.54L42.5 73.61M39.3 84.29L37.61 80.66M31.81 87.39L30.44 83.63M24.07 89.83L23.03 85.97M16.15 91.59L15.45 87.65M8.11 92.65L7.76 88.66M0 93L0 85M-8.11 92.65L-7.76 88.66M-16.15 91.59L-15.45 87.65M-24.07 89.83L-23.03 85.97M-31.81 87.39L-30.44 83.63M-39.3 84.29L-37.61 80.66M-46.5 80.54L-42.5 73.61M-53.34 76.18L-51.05 72.9M-59.78 71.24L-57.21 68.18M-65.76 65.76L-62.93 62.93M-71.24 59.78L-68.18 57.21M-76.18 53.34L-72.9 51.05M-80.54 46.5L-73.61 42.5M-84.29 39.3L-80.66 37.61M-87.39 31.81L-83.63 30.44M-89.83 24.07L-85.97 23.03M-91.59 16.15L-87.65 15.45M-92.65 8.11L-88.66 7.76M-93 0L-85 0M-92.65 -8.11L-88.66 -7.76M-91.59 -16.15L-87.65 -15.45M-89.83 -24.07L-85.97 -23.03M-87.39 -31.81L-83.63 -30.44M-84.29 -39.3L-80.66 -37.61M-80.54 -46.5L-73.61 -42.5M-76.18 -53.34L-72.9 -51.05M-71.24 -59.78L-68.18 -57.21M-65.76 -65.76L-62.93 -62.93M-59.78 -71.24L-57.21 -68.18M-53.34 -76.18L-51.05 -72.9M-46.5 -80.54L-42.5 -73.61M-39.3 -84.29L-37.61 -80.66M-31.81 -87.39L-30.44 -83.63M-24.07 -89.83L-23.03 -85.97M-16.15 -91.59L-15.45 -87.65M-8.11 -92.65L-7.76 -88.66"/></svg><svg class="anel anel-2" viewBox="-100 -100 200 200"><circle r="82"/><circle r="70"/><g class="runa"><path d="M0-6V6M0-6L4-2M0-1L4 3" transform="translate(0 -76) rotate(0) scale(0.62)"/><path d="M-3-6V6M-3-6L3 0L-3 6" transform="translate(29.08 -70.21) rotate(22.5) scale(0.62)"/><path d="M0-6V6M-4-2L4 2" transform="translate(53.74 -53.74) rotate(45) scale(0.62)"/><path d="M-3-6L3 6M3-6L-3 6M-4 0H4" transform="translate(70.21 -29.08) rotate(67.5) scale(0.62)"/><path d="M0-6V6M0-6L-4-2M0-6L4-2" transform="translate(76 0) rotate(90) scale(0.62)"/><path d="M-3 6V-6L3-1V6" transform="translate(70.21 29.08) rotate(112.5) scale(0.62)"/><path d="M-4-6L4 6M-4 6V-6" transform="translate(53.74 53.74) rotate(135) scale(0.62)"/><path d="M0-6L4 0L0 6L-4 0Z" transform="translate(29.08 70.21) rotate(157.5) scale(0.62)"/><path d="M-3-6V6M3-6V6M-3 0L3-4" transform="translate(0 76) rotate(180) scale(0.62)"/><path d="M0-6V6M0 0L4-4M0 0L-4-4" transform="translate(-29.08 70.21) rotate(202.5) scale(0.62)"/><path d="M-4-6H4M0-6V6M-3 6H3" transform="translate(-53.74 53.74) rotate(225) scale(0.62)"/><path d="M0 6V-6L4-3L0 0L4 3" transform="translate(-70.21 29.08) rotate(247.5) scale(0.62)"/><path d="M0-6V6M0-6L4-2M0-1L4 3" transform="translate(-76 0) rotate(270) scale(0.62)"/><path d="M-3-6V6M-3-6L3 0L-3 6" transform="translate(-70.21 -29.08) rotate(292.5) scale(0.62)"/><path d="M0-6V6M-4-2L4 2" transform="translate(-53.74 -53.74) rotate(315) scale(0.62)"/><path d="M-3-6L3 6M3-6L-3 6M-4 0H4" transform="translate(-29.08 -70.21) rotate(337.5) scale(0.62)"/></g></svg><svg class="anel anel-3" viewBox="-100 -100 200 200"><path d="M0 -70L70 0L0 70L-70 0ZM49.5 -49.5L49.5 49.5L-49.5 49.5L-49.5 -49.5Z"/></svg><svg class="anel anel-4" viewBox="-100 -100 200 200"><circle r="58" class="tracejado"/><path d="M0 -56L24.3 50.45L-43.78 -34.92L54.6 12.46L-54.6 12.46L43.78 -34.92L-24.3 50.45Z"/></svg><svg class="anel anel-5" viewBox="-100 -100 200 200"><circle r="40"/><path d="M0 -40L0 -33M10.35 -38.64L9.32 -34.77M20 -34.64L16.5 -28.58M28.28 -28.28L25.46 -25.46M34.64 -20L28.58 -16.5M38.64 -10.35L34.77 -9.32M40 0L33 0M38.64 10.35L34.77 9.32M34.64 20L28.58 16.5M28.28 28.28L25.46 25.46M20 34.64L16.5 28.58M10.35 38.64L9.32 34.77M0 40L0 33M-10.35 38.64L-9.32 34.77M-20 34.64L-16.5 28.58M-28.28 28.28L-25.46 25.46M-34.64 20L-28.58 16.5M-38.64 10.35L-34.77 9.32M-40 0L-33 0M-38.64 -10.35L-34.77 -9.32M-34.64 -20L-28.58 -16.5M-28.28 -28.28L-25.46 -25.46M-20 -34.64L-16.5 -28.58M-10.35 -38.64L-9.32 -34.77"/><g class="runa"><path d="M0-6V6M0-6L4-2M0-1L4 3" transform="translate(17.6 -42.5) rotate(22.5) scale(0.45)"/><path d="M-3-6V6M-3-6L3 0L-3 6" transform="translate(42.5 -17.6) rotate(67.5) scale(0.45)"/><path d="M0-6V6M-4-2L4 2" transform="translate(42.5 17.6) rotate(112.5) scale(0.45)"/><path d="M-3-6L3 6M3-6L-3 6M-4 0H4" transform="translate(17.6 42.5) rotate(157.5) scale(0.45)"/><path d="M0-6V6M0-6L-4-2M0-6L4-2" transform="translate(-17.6 42.5) rotate(202.5) scale(0.45)"/><path d="M-3 6V-6L3-1V6" transform="translate(-42.5 17.6) rotate(247.5) scale(0.45)"/><path d="M-4-6L4 6M-4 6V-6" transform="translate(-42.5 -17.6) rotate(292.5) scale(0.45)"/><path d="M0-6L4 0L0 6L-4 0Z" transform="translate(-17.6 -42.5) rotate(337.5) scale(0.45)"/></g></svg></div>
-      <img src="/img/logo2.png" alt="Gays & Garotas Hub" class="hero-logo-evento">
-    </div>
-    <h1 class="reveal"><span class="spooky-text">Baile Místico</span></h1>
-    <p class="abertura-subtitulo reveal" style="color:#ffffff;">Conectando creators, empreendedores, profissionais e marcas. Dessa vez, no Baile Místico.<br>Confira!</p>
-    <div class="abertura-acoes reveal">
-      <a href="#ingressos" class="btn bootzy link-pagamento-global">Garantir ingresso</a>
-      <a href="#sobre-hub" class="btn outline bootzy">Sobre o HUB</a>
-    </div>
-    <span class="abertura-datas reveal" id="heroDates">— carregando datas —</span>
-    <div class="countdown reveal" id="countdown">
-      <div class="bloco-tempo">
-        <div class="num" id="cd-dias">00</div>
-        <div class="lbl">DIAS</div>
-      </div>
-      <div class="separador"></div>
-      <div class="relogio">
-        <div class="bloco-tempo">
-          <div class="num" id="cd-horas">00</div>
-          <div class="lbl">HR</div>
-        </div>
-        <div class="separador">:</div>
-        <div class="bloco-tempo">
-          <div class="num" id="cd-min">00</div>
-          <div class="lbl">MIN</div>
-        </div>
-        <div class="separador">:</div>
-        <div class="bloco-tempo">
-          <div class="num" id="cd-seg">00</div>
-          <div class="lbl">SEG</div>
-        </div>
-      </div>
-    </div>
+  <div class="abertura-brilho" aria-hidden="true"></div>
+  <div class="hero-marca">
+    <div class="circulo-runas" aria-hidden="true"><svg class="anel anel-1" viewBox="-100 -100 200 200"><circle r="97"/><circle r="93"/><path d="M0 -93L0 -85M8.11 -92.65L7.76 -88.66M16.15 -91.59L15.45 -87.65M24.07 -89.83L23.03 -85.97M31.81 -87.39L30.44 -83.63M39.3 -84.29L37.61 -80.66M46.5 -80.54L42.5 -73.61M53.34 -76.18L51.05 -72.9M59.78 -71.24L57.21 -68.18M65.76 -65.76L62.93 -62.93M71.24 -59.78L68.18 -57.21M76.18 -53.34L72.9 -51.05M80.54 -46.5L73.61 -42.5M84.29 -39.3L80.66 -37.61M87.39 -31.81L83.63 -30.44M89.83 -24.07L85.97 -23.03M91.59 -16.15L87.65 -15.45M92.65 -8.11L88.66 -7.76M93 0L85 0M92.65 8.11L88.66 7.76M91.59 16.15L87.65 15.45M89.83 24.07L85.97 23.03M87.39 31.81L83.63 30.44M84.29 39.3L80.66 37.61M80.54 46.5L73.61 42.5M76.18 53.34L72.9 51.05M71.24 59.78L68.18 57.21M65.76 65.76L62.93 62.93M59.78 71.24L57.21 68.18M53.34 76.18L51.05 72.9M46.5 80.54L42.5 73.61M39.3 84.29L37.61 80.66M31.81 87.39L30.44 83.63M24.07 89.83L23.03 85.97M16.15 91.59L15.45 87.65M8.11 92.65L7.76 88.66M0 93L0 85M-8.11 92.65L-7.76 88.66M-16.15 91.59L-15.45 87.65M-24.07 89.83L-23.03 85.97M-31.81 87.39L-30.44 83.63M-39.3 84.29L-37.61 80.66M-46.5 80.54L-42.5 73.61M-53.34 76.18L-51.05 72.9M-59.78 71.24L-57.21 68.18M-65.76 65.76L-62.93 62.93M-71.24 59.78L-68.18 57.21M-76.18 53.34L-72.9 51.05M-80.54 46.5L-73.61 42.5M-84.29 39.3L-80.66 37.61M-87.39 31.81L-83.63 30.44M-89.83 24.07L-85.97 23.03M-91.59 16.15L-87.65 15.45M-92.65 8.11L-88.66 7.76M-93 0L-85 0M-92.65 -8.11L-88.66 -7.76M-91.59 -16.15L-87.65 -15.45M-89.83 -24.07L-85.97 -23.03M-87.39 -31.81L-83.63 -30.44M-84.29 -39.3L-80.66 -37.61M-80.54 -46.5L-73.61 -42.5M-76.18 -53.34L-72.9 -51.05M-71.24 -59.78L-68.18 -57.21M-65.76 -65.76L-62.93 -62.93M-59.78 -71.24L-57.21 -68.18M-53.34 -76.18L-51.05 -72.9M-46.5 -80.54L-42.5 -73.61M-39.3 -84.29L-37.61 -80.66M-31.81 -87.39L-30.44 -83.63M-24.07 -89.83L-23.03 -85.97M-16.15 -91.59L-15.45 -87.65M-8.11 -92.65L-7.76 -88.66"/></svg><svg class="anel anel-2" viewBox="-100 -100 200 200"><circle r="82"/><circle r="70"/><g class="runa"><path d="M0-6V6M0-6L4-2M0-1L4 3" transform="translate(0 -76) rotate(0) scale(0.62)"/><path d="M-3-6V6M-3-6L3 0L-3 6" transform="translate(29.08 -70.21) rotate(22.5) scale(0.62)"/><path d="M0-6V6M-4-2L4 2" transform="translate(53.74 -53.74) rotate(45) scale(0.62)"/><path d="M-3-6L3 6M3-6L-3 6M-4 0H4" transform="translate(70.21 -29.08) rotate(67.5) scale(0.62)"/><path d="M0-6V6M0-6L-4-2M0-6L4-2" transform="translate(76 0) rotate(90) scale(0.62)"/><path d="M-3 6V-6L3-1V6" transform="translate(70.21 29.08) rotate(112.5) scale(0.62)"/><path d="M-4-6L4 6M-4 6V-6" transform="translate(53.74 53.74) rotate(135) scale(0.62)"/><path d="M0-6L4 0L0 6L-4 0Z" transform="translate(29.08 70.21) rotate(157.5) scale(0.62)"/><path d="M-3-6V6M3-6V6M-3 0L3-4" transform="translate(0 76) rotate(180) scale(0.62)"/><path d="M0-6V6M0 0L4-4M0 0L-4-4" transform="translate(-29.08 70.21) rotate(202.5) scale(0.62)"/><path d="M-4-6H4M0-6V6M-3 6H3" transform="translate(-53.74 53.74) rotate(225) scale(0.62)"/><path d="M0 6V-6L4-3L0 0L4 3" transform="translate(-70.21 29.08) rotate(247.5) scale(0.62)"/><path d="M0-6V6M0-6L4-2M0-1L4 3" transform="translate(-76 0) rotate(270) scale(0.62)"/><path d="M-3-6V6M-3-6L3 0L-3 6" transform="translate(-70.21 -29.08) rotate(292.5) scale(0.62)"/><path d="M0-6V6M-4-2L4 2" transform="translate(-53.74 -53.74) rotate(315) scale(0.62)"/><path d="M-3-6L3 6M3-6L-3 6M-4 0H4" transform="translate(-29.08 -70.21) rotate(337.5) scale(0.62)"/></g></svg><svg class="anel anel-3" viewBox="-100 -100 200 200"><path d="M0 -70L70 0L0 70L-70 0ZM49.5 -49.5L49.5 49.5L-49.5 49.5L-49.5 -49.5Z"/></svg><svg class="anel anel-4" viewBox="-100 -100 200 200"><circle r="58" class="tracejado"/><path d="M0 -56L24.3 50.45L-43.78 -34.92L54.6 12.46L-54.6 12.46L43.78 -34.92L-24.3 50.45Z"/></svg><svg class="anel anel-5" viewBox="-100 -100 200 200"><circle r="40"/><path d="M0 -40L0 -33M10.35 -38.64L9.32 -34.77M20 -34.64L16.5 -28.58M28.28 -28.28L25.46 -25.46M34.64 -20L28.58 -16.5M38.64 -10.35L34.77 -9.32M40 0L33 0M38.64 10.35L34.77 9.32M34.64 20L28.58 16.5M28.28 28.28L25.46 25.46M20 34.64L16.5 28.58M10.35 38.64L9.32 34.77M0 40L0 33M-10.35 38.64L-9.32 34.77M-20 34.64L-16.5 28.58M-28.28 28.28L-25.46 25.46M-34.64 20L-28.58 16.5M-38.64 10.35L-34.77 9.32M-40 0L-33 0M-38.64 -10.35L-34.77 -9.32M-34.64 -20L-28.58 -16.5M-28.28 -28.28L-25.46 -25.46M-20 -34.64L-16.5 -28.58M-10.35 -38.64L-9.32 -34.77"/><g class="runa"><path d="M0-6V6M0-6L4-2M0-1L4 3" transform="translate(17.6 -42.5) rotate(22.5) scale(0.45)"/><path d="M-3-6V6M-3-6L3 0L-3 6" transform="translate(42.5 -17.6) rotate(67.5) scale(0.45)"/><path d="M0-6V6M-4-2L4 2" transform="translate(42.5 17.6) rotate(112.5) scale(0.45)"/><path d="M-3-6L3 6M3-6L-3 6M-4 0H4" transform="translate(17.6 42.5) rotate(157.5) scale(0.45)"/><path d="M0-6V6M0-6L-4-2M0-6L4-2" transform="translate(-17.6 42.5) rotate(202.5) scale(0.45)"/><path d="M-3 6V-6L3-1V6" transform="translate(-42.5 17.6) rotate(247.5) scale(0.45)"/><path d="M-4-6L4 6M-4 6V-6" transform="translate(-42.5 -17.6) rotate(292.5) scale(0.45)"/><path d="M0-6L4 0L0 6L-4 0Z" transform="translate(-17.6 -42.5) rotate(337.5) scale(0.45)"/></g></svg></div>
+    <img src="/img/logo2.png" alt="Gays e Garotas Hub" class="hero-logo" width="1080" height="512">
+  </div>
+  <h1 class="baile">Baile Místico</h1>
+  <p class="abertura-texto">Um encontro que conecta creators, empreendedores, profissionais e marcas da comunidade LGBTQIAPN+. Desta vez, no Baile Místico.</p>
+
+  <ul class="fichas">
+    <li><svg class="ic"><use href="#i-cal"/></svg>12 de dezembro</li>
+    <li><svg class="ic"><use href="#i-clock"/></svg>14h às 22h</li>
+    <li><svg class="ic"><use href="#i-pin"/></svg>Onze Onze House, São Paulo</li>
+  </ul>
+
+  <div class="abertura-acoes">
+    <a href="#ingressos" class="pilula azul">Garantir ingresso</a>
+    <a href="#sobre" class="pilula vidro">Sobre o Hub</a>
   </div>
 </section>
 
-<section class="section section-alt" id="programacao">
-  <div class="container">
-    <span class="eyebrow reveal">Como será?</span>
-    <h2 class="reveal">Programação</h2>
-    
-    <div class="prog-scroll">
-      <div class="prog-list" id="progList"></div>
-    </div>
+<section class="secao" id="programacao">
+  <div class="caixa estreita">
+    <p class="rotulo">Como será</p>
+    <h2>Programação</h2>
+    <ul class="lista-grupo agenda" id="agenda"></ul>
   </div>
 </section>
 
-<div hidden class="marquee">
-  <div class="marquee-track" id="marqueeTrack"></div>
-</div>
-
-<section class="section" id="experiencia">
-  <div class="container">
-    <span class="eyebrow reveal">experiência</span>
-    <h2 class="titulo-anos2000 reveal"><span class="spooky-text">Baile Místico</span></h2>
-    <div class="experiencia-texto">
-      <p class="reveal">Prepare-se para o Baile Místico do Gays e Garotas Hub.</p>
-      <div class="experiencia-scroll">
-        <div class="experiencia-cards" id="experienciaCards">
-          <div class="experiencia-card reveal">
-            <img src="/img/experiencia/comunidade.jpg" alt="Comunidade">
-            <strong>Comunidade</strong><br>
-            <span>Um ambiente acolhedor, livre de preconceitos, feito por nós e para nós.</span>
-          </div>
-          <div class="experiencia-card reveal">
-            <img src="/img/experiencia/workshops.jpg" alt="Painéis & Conversas">
-            <strong>Dinâmicas</strong><br>
-            <span>Troque ideias e experiências com diversas pessoas e especialistas da área através de dinâmicas de conexão.</span>
-          </div>
-          <div class="experiencia-card reveal">
-            <img src="/img/experiencia/conexoes.jpg" alt="Conexões">
-            <strong>Conexões</strong><br>
-            <span>Faça networking com criadores e profissionais de nichos diversos.</span>
-          </div>
-          <div class="experiencia-card reveal">
-            <img src="/img/experiencia/experiencias.jpg" alt="Experiências">
-            <strong>Experiências</strong><br>
-            <span>Ativações exclusivas das marcas parceiras.</span>
-          </div>
-        </div>
-      </div>
-      <a href="#ingressos" class="btn bootzy link-pagamento-global" style="margin-top:10px;">Quero fazer parte</a>
-    </div>
+<section class="secao" id="experiencia">
+  <div class="caixa">
+    <p class="rotulo">Experiência</p>
+    <h2>O que você vai viver</h2>
+    <p class="intro">Prepare-se para o Baile Místico do Gays e Garotas Hub.</p>
+    <div class="faixa" id="experiencias"></div>
   </div>
 </section>
 
-<section class="section section-alt" id="espaco">
-  <div class="container">
-    <span class="eyebrow reveal">Estrutura</span>
-    <h2 class="reveal">Espaço</h2>
-    <a href="https://www.google.com/maps/search/?api=1&query=Onze+Onze+House+R.+S%C3%A3o+Domingos,+54+-+Bela+Vista,+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener noreferrer" class="reveal" style="display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-family: var(--font-body); font-weight: 600; color: var(--muted); margin-bottom: 20px; text-transform: none; letter-spacing: 0.02em; text-decoration: none; transition: color 0.2s ease;" onmouseover="this.style.color='var(--text)'" onmouseout="this.style.color='var(--muted)'">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="flex-shrink: 0; color: var(--accent-2);">
-        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-        <circle cx="12" cy="10" r="3"></circle>
-      </svg>
-      Onze Onze House - Espaço Cultural - R. São Domingos, 54 - Bela Vista, São Paulo - SP, 01326-000
+<section class="secao" id="espaco">
+  <div class="caixa">
+    <p class="rotulo">Estrutura</p>
+    <h2>Espaço</h2>
+    <a class="endereco" href="https://www.google.com/maps/search/?api=1&query=Onze+Onze+House+R.+S%C3%A3o+Domingos,+54+-+Bela+Vista,+S%C3%A3o+Paulo+-+SP" target="_blank" rel="noopener noreferrer">
+      <span class="icone-fundo"><svg class="ic"><use href="#i-pin"/></svg></span>
+      <span><strong>Onze Onze House - Espaço Cultural</strong><small>R. São Domingos, 54 - Bela Vista, São Paulo - SP, 01326-000</small></span>
+      <svg class="ic seta"><use href="#i-right"/></svg>
     </a>
-    <div class="ambiente-scroll">
-      <div class="ambiente-grid" id="ambienteGrid"></div>
-    </div>
+    <div class="faixa fotos" id="ambientes"></div>
   </div>
 </section>
 
-<section class="section" id="ingressos">
-  <div class="container">
-    <span class="eyebrow reveal">Ingresso</span>
-    <h2 class="reveal">Venha fazer parte</h2>
-    
-    <!-- Card de compra posicionado primeiro com design reformulado -->
-    <div id="ticketCompraGrid" style="margin-bottom: 48px;"></div>
-
-    <!-- Depoimentos "O que a galera do HUB diz" posicionado logo abaixo -->
-    <h3 class="reveal" style="font-size: 14px; font-family: var(--font-body); font-weight: 600; color: var(--muted); margin-bottom: 16px; text-transform: none; letter-spacing: 0.02em;">O que a galera do HUB diz:</h3>
-    <div class="feedbacks-scroll">
-      <div class="tickets-grid" id="feedbacksGrid"></div>
-    </div>
+<section class="secao" id="ingressos">
+  <div class="caixa estreita">
+    <p class="rotulo">Ingresso</p>
+    <h2>Venha fazer parte</h2>
+    <div id="ingresso"></div>
+  </div>
+  <div class="caixa">
+    <h3 class="subtitulo">O que dizem sobre o Hub</h3>
+    <div class="faixa" id="depoimentos"></div>
   </div>
 </section>
 
-<section class="section section-alt" id="empreenda">
-  <div class="container">
-    <span class="eyebrow reveal">Negócios</span>
-    <div class="empreenda-content reveal">
-      <div class="empreenda-left">
-        <div class="empreenda-logo">
-          <img src="/img/empreenda/logo-empreenda-branco.png" alt="Empreenda LGBT+">
-        </div>
+<section class="secao" id="empreenda">
+  <div class="caixa">
+    <p class="rotulo">Negócios</p>
+    <div class="cartao empreenda">
+      <div class="empreenda-fotos" id="empreendaFotos">
+        <img src="/img/empreenda/btk.jpg" alt="Marca do Empreenda LGBT+: BTK" class="ativa">
+        <img src="/img/empreenda/ju.jpg" alt="Marca do Empreenda LGBT+: Ju" loading="lazy">
+        <img src="/img/empreenda/inhai.jpg" alt="Marca do Empreenda LGBT+: Nhaí" loading="lazy">
+        <img src="/img/empreenda/olizen.jpg" alt="Marca do Empreenda LGBT+: Olizen" loading="lazy">
+        <div class="indicadores" id="empreendaPontos"></div>
       </div>
-      <div class="empreenda-right">
-        <!-- Carrossel de fotos para passar -->
-        <div class="empreenda-slider-wrapper">
-          <button type="button" class="slider-btn prev" id="empreendaPrev" aria-label="Foto anterior">❮</button>
-          <div class="empreenda-slider" id="empreendaSlider">
-            <div class="empreenda-slide">
-              <img src="/img/empreenda/btk.jpg" alt="Empreenda LGBT+ BTK">
-            </div>
-            <div class="empreenda-slide">
-              <img src="/img/empreenda/ju.jpg" alt="Empreenda LGBT+ Ju">
-            </div>
-            <div class="empreenda-slide">
-              <img src="/img/empreenda/inhai.jpg" alt="Empreenda LGBT+ Nhaí">
-            </div>
-            <div class="empreenda-slide">
-              <img src="/img/empreenda/olizen.jpg" alt="Empreenda LGBT+ Olizen">
-            </div>
-          </div>
-          <button type="button" class="slider-btn next" id="empreendaNext" aria-label="Próxima foto">❯</button>
-          <div class="slider-dots" id="empreendaDots"></div>
-        </div>
-
-        <div class="empreenda-text">
-          <h3>Conheça a iniciativa</h3>
-          <p>O Empreenda LGBT+ é uma solução com oportunidades e negócios para a comunidade LGBTQIAPN+. Torne-se um parceiro estratégico, exponha sua marca e conecte-se diretamente com um público engajado e de alto potencial. Inscreva-se e fortaleça a nossa rede.</p>
-          <a href="https://docs.google.com/forms/d/e/1FAIpQLSfS6Ie-S19qD1J0TNaT3D2ql1tO0oXCIEPsG9aiCp3sFIH12Q/viewform" target="_blank" rel="noopener noreferrer" class="btn bootzy" style="margin-top:24px;">Inscrever-se</a>
-        </div>
+      <div class="empreenda-texto">
+        <img src="/img/empreenda/logo-empreenda-branco.png" alt="Empreenda LGBT+" class="empreenda-logo" width="765" height="296">
+        <h3>Conheça a iniciativa</h3>
+        <p>O Empreenda LGBT+ reúne oportunidades e negócios para a comunidade LGBTQIAPN+. Seja parceiro estratégico, exponha sua marca e conecte-se diretamente com um público engajado. Inscreva-se e fortaleça a nossa rede.</p>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSfS6Ie-S19qD1J0TNaT3D2ql1tO0oXCIEPsG9aiCp3sFIH12Q/viewform" target="_blank" rel="noopener noreferrer" class="pilula vidro">Inscrever-se</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="section" id="sobre-hub">
-  <div class="container">
-    <span class="eyebrow reveal">Gays e Garotas</span>
-    <h2 class="reveal">Sobre o HUB</h2>
-    <p class="reveal" style="color: var(--muted); font-size: 17px; max-width: 800px; margin-bottom: 40px; line-height: 1.1; text-align: justify; hyphens: auto;">
-      Somos um ecossistema. O Gays e Garotas conecta mentes criativas, marcas visionárias, talentos da comunidade LGBTQIAPN+ e empreendedores para gerar impacto, negócios e pertencimento.
-    </p>
-    <div class="sobre-scroll">
-      <div class="sobre-grid">
-        <div class="sobre-card reveal">
-          <h3>Na mídia: Universo LGBTQIA+</h3>
-          <p>Em quatro meses, o Gays e Garotas Hub reuniu cerca de 100 profissionais LGBTQIAPN+ e movimentou mais de R$ 50 mil em oportunidades. A matéria conta a nossa história.</p>
-          <a href="https://www.instagram.com/p/DdAXYoHjvfg/" target="_blank" rel="noopener noreferrer" class="btn outline bootzy" style="align-self: center; margin-top: auto; padding: 0 22px; font-size: 13px;">Ler a matéria</a>
-        </div>
-        <div class="sobre-card reveal">
-          <h3>Assista no Luize Talks</h3>
-          <p></p>
-          <div style="margin-top:5px; border-radius:12px; overflow:hidden; max-width:100%;">
-            <iframe width="220" height="124" src="https://www.youtube-nocookie.com/embed/OHNPaNDUhj0" title="Na Mídia e Imprensa" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="display:block; width:100%; height:auto; aspect-ratio:16/9;"></iframe>
-          </div>
-        </div>
-        <div class="sobre-card reveal">
-          <h3>Parcerias Estratégicas</h3>
-          <p>Parcerias com marcas da nossa comunidade para nossa comunidade, como: Nhaí Café, Instituto Jardins, Olizen BR e Gunther Galeria.</p>
-        </div>
-      </div>
+<section class="secao" id="sobre">
+  <div class="caixa">
+    <p class="rotulo">Gays e Garotas Hub</p>
+    <h2>Sobre o Hub</h2>
+    <p class="intro">Somos um ecossistema. O Gays e Garotas Hub conecta mentes criativas, marcas visionárias, talentos da comunidade LGBTQIAPN+ e empreendedores para gerar impacto, negócios e pertencimento.</p>
+    <div class="grade-3">
+      <article class="cartao texto">
+        <p class="rotulo pequeno">Na mídia</p>
+        <h3>Universo LGBTQIA+</h3>
+        <p>Em quatro meses, o Gays e Garotas Hub reuniu cerca de 100 profissionais LGBTQIAPN+ e movimentou mais de R$ 50 mil em oportunidades. A matéria conta a nossa história.</p>
+        <a href="https://www.instagram.com/p/DdAXYoHjvfg/" target="_blank" rel="noopener noreferrer" class="link">Ler a matéria<svg class="ic"><use href="#i-right"/></svg></a>
+      </article>
+      <article class="cartao texto">
+        <p class="rotulo pequeno">Entrevista</p>
+        <h3>Assista no Luize Talks</h3>
+        <button class="video" type="button" id="videoLuize" data-id="OHNPaNDUhj0" aria-label="Assistir à entrevista no Luize Talks">
+          <img src="https://i.ytimg.com/vi/OHNPaNDUhj0/hqdefault.jpg" alt="" loading="lazy">
+          <span class="video-play"><svg class="ic"><use href="#i-play"/></svg></span>
+        </button>
+      </article>
+      <article class="cartao texto">
+        <p class="rotulo pequeno">Parcerias</p>
+        <h3>Parcerias estratégicas</h3>
+        <p>Trabalhamos com marcas da nossa comunidade, para a nossa comunidade: Nhaí Café, Instituto Jardins, Olizen BR e Gunther Galeria.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="section section-alt" id="edicoes-anteriores">
-  <div class="container">
-    <span class="eyebrow reveal">Histórico</span>
-    <h2 class="reveal">Edições Anteriores</h2>
-    <p class="reveal" style="color: var(--muted); font-size: 17px; max-width: 800px; margin-bottom: 20px; line-height: 1.1; text-align: justify; hyphens: auto;">
-      Centenas de histórias, parcerias fechadas e noites memoráveis. Confira os marcos que construíram nossa trajetória até a aguardada edição atual.
-    </p>
-    <div class="edicoes-scroll">
-      <div class="edicoes-grid">
+<section class="secao" id="edicoes">
+  <div class="caixa">
+    <p class="rotulo">Histórico</p>
+    <h2>Edições anteriores</h2>
+    <p class="intro">Centenas de histórias, parcerias fechadas e noites memoráveis. Conheça as edições que construíram a nossa trajetória até aqui.</p>
+    <div class="faixa fotos-edicao" id="edicoesLista"></div>
+  </div>
+</section>
 
-        <div class="edicao-card reveal">
-          <img src="/img/eventos/quarta-edicao.JPEG" alt="4ª Edição G&G" class="edicao-foto">
-          <div class="edicao-info">
-            <span class="edicao-tag">Nossa história</span>
-            <h3>4ª Edição</h3>
-          </div>
-        </div>
+<section class="secao" id="perguntas">
+  <div class="caixa estreita">
+    <p class="rotulo">Ajuda</p>
+    <h2>Perguntas frequentes</h2>
+    <div class="lista-grupo" id="faq"></div>
+  </div>
+</section>
 
-        <div class="edicao-card reveal">
-          <img src="/img/eventos/terceira-edicao.JPEG" alt="3ª Edição G&G" class="edicao-foto">
-          <div class="edicao-info">
-            <span class="edicao-tag">Crescimento do HUB</span>
-            <h3>3ª Edição</h3>
-          </div>
-        </div>
+</main>
 
-        <div class="edicao-card reveal">
-          <img src="/img/eventos/segunda-edicao.JPEG" alt="2ª Edição G&G" class="edicao-foto">
-          <div class="edicao-info">
-            <span class="edicao-tag">Mudança para HUB</span>
-            <h3>2ª Edição</h3>
-          </div>
-        </div>
-        
-        <div class="edicao-card reveal">
-          <img src="/img/eventos/primeira-edicao.JPEG" alt="1ª Edição G&G" class="edicao-foto">
-          <div class="edicao-info">
-            <span class="edicao-tag">Quando éramos G&G do MKT</span>
-            <h3>1ª Edição</h3>
-          </div>
-        </div>
-        
+<footer class="rodape" id="rodape">
+  <div class="caixa">
+    <div class="rodape-contagem">
+      <span class="faltam">Faltam</span>
+      <div class="contagem" id="contagem" aria-label="Contagem regressiva para o evento">
+        <div><b id="cd-dias">00</b><span>dias</span></div>
+        <div><b id="cd-horas">00</b><span>horas</span></div>
+        <div><b id="cd-min">00</b><span>min</span></div>
+        <div><b id="cd-seg">00</b><span>seg</span></div>
       </div>
+      <span class="para-evento">para o Baile Místico</span>
     </div>
-  </div>
-</section>
-
-<section class="section" id="info">
-  <div class="container" style="max-width:820px;">
-    <span class="eyebrow reveal">FAQ</span>
-    <h2 class="reveal">Perguntas frequentes</h2>
-    <div id="faqList"></div>
-  </div>
-</section>
-
-<footer class="reveal">
-  <div class="container">
-    <div class="footer-top">
-      <div class="footer-brand reveal">
-        <img src="/img/logo2.png" alt="Gays & Garotas Hub" class="footer-logo">
-        <p>Nosso hub que conecta creators, empreendedores e marcas em ambientes seguros.<br>Idealizado por Julio Tuschi<br>🏳️‍🌈</p>
-        <div class="social-row" id="socialRow"></div>
+    <div class="rodape-topo">
+      <div class="rodape-marca">
+        <img src="/img/logo2.png" alt="Gays e Garotas Hub" class="rodape-logo" width="1080" height="512" loading="lazy">
+        <p>O hub que conecta creators, empreendedores e marcas em ambientes seguros. Idealizado por Julio Tuschi.</p>
+        <div class="redes">
+          <a href="https://instagram.com/gaysegarotashub" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="ic"><use href="#i-ig"/></svg></a>
+          <a href="https://tiktok.com/@gaysegarotashub" target="_blank" rel="noopener noreferrer" aria-label="TikTok"><svg class="ic"><use href="#i-tt"/></svg></a>
+          <a href="https://www.linkedin.com/company/gaysegarotashub/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><svg class="ic"><use href="#i-in"/></svg></a>
+        </div>
       </div>
-      <div class="footer-links reveal">
-        <div class="footer-col">
+      <div class="rodape-colunas">
+        <div>
           <h4>Evento</h4>
           <a href="#programacao">Programação</a>
           <a href="#espaco">Espaço</a>
           <a href="#ingressos">Ingressos</a>
-          <a href="#sobre-hub">Sobre o HUB</a>
+          <a href="#sobre">Sobre o Hub</a>
         </div>
-        <div class="footer-col">
+        <div>
           <h4>Suporte</h4>
-          <a href="#info">FAQ</a>
-          <a href="https://ig.me/m/gaysegarotashub" target="_blank" rel="noopener noreferrer">Contato</a>
-          <a href="#">Início</a>
+          <a href="#perguntas">Perguntas frequentes</a>
+          <a href="https://ig.me/m/gaysegarotashub" target="_blank" rel="noopener noreferrer">Fale com a gente</a>
           <a href="/privacidade/">Privacidade</a>
           <a href="#" data-cookies>Preferências de cookies</a>
         </div>
       </div>
     </div>
-    <div class="footer-bottom reveal">
+    <div class="rodape-base">
       <span>© 2026 Gays e Garotas Hub. Todos os direitos reservados.</span>
-      <span>Feito com ♥ KND</span>
+      <img src="/img/logo/mirtilus-branco.png" alt="Mirtilus" class="mirtilus" width="480" height="113" loading="lazy">
+      <span class="feito">Feito com <svg class="ic"><use href="#i-heart"/></svg> por KND</span>
     </div>
   </div>
 </footer>
 
-<a href="#" id="backToTop" class="back-to-top" aria-label="Voltar ao topo">
-  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-    <path d="M18 15l-6-6-6 6"/>
-  </svg>
-</a>
+<div class="barra-compra" id="barraCompra" aria-hidden="true">
+  <div><small>Ingresso a partir de</small><strong class="verde"><svg class="ic"><use href="#i-pix"/></svg>R$ 240</strong></div>
+  <a href="#ingressos" class="pilula azul" tabindex="-1">Comprar ingresso</a>
+</div>
 
-<script src="/evento/script.js?v=6"></script>
+<a href="#inicio" class="botao-vidro voltar" id="voltarTopo" aria-label="Voltar ao topo"><svg class="ic"><use href="#i-up"/></svg></a>
+
+<script src="/evento/script.js?v=8"></script>
 </body>
 </html>
