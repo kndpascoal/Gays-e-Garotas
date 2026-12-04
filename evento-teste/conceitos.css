@@ -53,3 +53,6 @@
 
 @keyframes aparece { from { opacity: 0; transform: scale(.88); filter: blur(10px); } }
 @media (prefers-reduced-motion: reduce) { .tema-a *, .tema-b *, .tema-c *, .estrelas i { animation: none !important; opacity: 1; } .tema-c .diamante { display: none; } }
+
+/* as páginas guardadas mantêm a fonte de antes (o evento passou para a Playfair, dono 03/12) */
+.baile { font-family: "Uncial Antiqua", Georgia, serif; font-weight: 400; text-transform: none; letter-spacing: .01em; }

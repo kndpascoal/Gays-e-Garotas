@@ -35,3 +35,6 @@
 @media (prefers-reduced-motion: reduce) { .coroa, .coroa-luz, .carta, .carta-sobe, .face::after { animation: none !important; } }
 /* "Baile Místico" no champanhe da direção A (Noite celeste) (dono, 03/12) */
 .baile { background: linear-gradient(180deg, #FBEFD2, #D9B26A); -webkit-background-clip: text; background-clip: text; color: transparent; text-shadow: none; }
+
+/* as páginas guardadas mantêm a fonte de antes (o evento passou para a Playfair, dono 03/12) */
+.baile { font-family: "Uncial Antiqua", Georgia, serif; font-weight: 400; text-transform: none; letter-spacing: .01em; }

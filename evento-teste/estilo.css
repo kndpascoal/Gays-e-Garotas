@@ -17,7 +17,7 @@
   --pix: #4FD1C2;       /* o verde-azulado do Pix no app (components/PriceText, escuro) */
   --sistema: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, system-ui, sans-serif;
   --titulo: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, system-ui, sans-serif;
-  --baile: "Uncial Antiqua", Georgia, serif;   /* escolhida pelo dono (03/12), Google Fonts, OFL */
+  --baile: "Playfair Display", Georgia, serif;   /* a do cartaz: dono escolheu a C (03/12), Google Fonts, OFL */
   --topo-h: 64px;
   --raio: 22px;
   --largura: 1120px;
@@ -149,8 +149,8 @@ ul, ol { list-style: none; }
 @keyframes gira { to { transform: rotate(360deg); } }
 
 .baile {
-  font-family: var(--baile); font-weight: 400; line-height: 1.05;
-  font-size: clamp(28px, 9.2vw, 60px); letter-spacing: .01em;
+  font-family: var(--baile); font-weight: 600; line-height: 1.05; text-transform: uppercase;
+  font-size: clamp(28px, 9.2vw, 60px); letter-spacing: -.03em;
   background: linear-gradient(180deg, #FBEFD2, #D9B26A); -webkit-background-clip: text; background-clip: text; color: transparent;   /* champanhe da Noite celeste (dono, 03/12) */
 }
 .abertura-texto { max-width: 560px; margin-top: clamp(14px, 4vw, 24px); color: rgba(243, 245, 244, .86); font-size: clamp(16px, 2.2vw, 19px); text-wrap: balance; }
